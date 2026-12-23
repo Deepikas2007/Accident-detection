@@ -1,0 +1,137 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  margin: 0;
+}
+
+.header {
+  background: white;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.status-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.monitor-card {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  position: relative;
+}
+
+.monitor-card button {
+  width: 100%;
+  padding: 15px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.badge {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.inactive {
+  background: #eee;
+  color: red;
+}
+
+.active {
+  background: #e6ffe6;
+  color: green;
+}
+
+.forms {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  min-height: 70px;
+}
+
+.dark {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+#contactList {
+  padding: 0;
+}
+
+#contactList li {
+  list-style: none;
+  background: #f1f1f1;
+  padding: 8px;
+  margin-top: 6px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.delete {
+  cursor: pointer;
+  color: red;
+  font-weight: bold;
+}
+
+.map-section {
+  display: none;
+  background: white;
+  margin: 20px;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.map-section iframe {
+  width: 100%;
+  height: 300px;
+  border: none;
+  border-radius: 10px;
+}
